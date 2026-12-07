@@ -1,0 +1,1 @@
+select count(*) from USERDATAS where email='pr@gmail.com' and password='123'
